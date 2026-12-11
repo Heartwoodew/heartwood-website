@@ -174,11 +174,11 @@
           String(data.get("message") || "")
         ];
         var subject = "Heartwood enquiry — " + kind;
-        var href = "mailto:" + (cfg.email || "alex@heartwoodew.com")
+        var href = "mailto:" + (cfg.email || "patrick@heartwoodew.com")
           + "?subject=" + encodeURIComponent(subject)
           + "&body=" + encodeURIComponent(lines.join("\n"));
         window.location.href = href;
-        say("Your email app should open with this enquiry. If it doesn't, write to " + (cfg.email || "alex@heartwoodew.com") + ".");
+        say("Your email app should open with this enquiry. If it doesn't, write to " + (cfg.email || "patrick@heartwoodew.com") + ".");
         if (button) button.disabled = false;
         return;
       }
@@ -197,7 +197,7 @@
           done.focus();
         }
       }).catch(function () {
-        say("That didn't send. Email " + (cfg.email || "alex@heartwoodew.com") + " and it will get through.", "error");
+        say("That didn't send. Email " + (cfg.email || "patrick@heartwoodew.com") + " and it will get through.", "error");
         if (button) button.disabled = false;
       });
     });
