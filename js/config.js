@@ -5,10 +5,10 @@
    Search the project for TODO_ before you point a domain at the site. */
 window.HEARTWOOD_CONFIG = {
   /* Shown on the site. */
-  phoneDisplay: "0499 802 812",
+  phoneDisplay: "0459 859 805",
   /* Tap-to-call number. */
-  phoneTel: "+61499802812",
-  email: "alex@heartwoodew.com",
+  phoneTel: "+61459859805",
+  email: "patrick@heartwoodew.com",
   /* Formspree form URL. While this contains TODO, the form opens an email instead. */
   formEndpoint: "https://formspree.io/f/TODO_FORMSPREE_ID",
   siteUrl: "https://heartwoodew.com"

@@ -20,10 +20,10 @@ Use a local server. Opening the HTML files directly (`file://`) will not load th
 
 ### Phone
 
-The public number is 0499 802 812.
+The public number is 0459 859 805.
 
-- `phoneDisplay` in `js/config.js` is `0499 802 812`. That is what people see when JavaScript runs.
-- `phoneTel` in `js/config.js` is `+61499802812`. That is the tap-to-call link.
+- `phoneDisplay` in `js/config.js` is `0459 859 805`. That is what people see when JavaScript runs.
+- `phoneTel` in `js/config.js` is `+61459859805`. That is the tap-to-call link.
 - The same number is in the HTML `tel:` links, and in the LocalBusiness `telephone` field in `index.html`, so it is still there with JavaScript off.
 
 If the number changes, update `js/config.js`, the `tel:` links, and that schema field together.
@@ -32,7 +32,7 @@ If the number changes, update `js/config.js`, the `tel:` links, and that schema 
 
 `email` in `js/config.js` is what the form and the on-page addresses use when JavaScript runs.
 
-The same address is also written into the HTML so it still works with JavaScript off. If you change the address, update `email` in `js/config.js` and search the project for `alex@heartwoodew.com`.
+The same address is also written into the HTML so it still works with JavaScript off. If you change the address, update `email` in `js/config.js` and search the project for `patrick@heartwoodew.com`.
 
 ### Contact form
 
