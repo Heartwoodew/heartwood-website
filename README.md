@@ -1,6 +1,6 @@
 # Heartwood Earthworx
 
-Static marketing site for Heartwood Earthworx Pty Ltd (ABN 31 667 738 098), a civil earthworks contractor based at 63-69 Gleeson St, New Beith QLD 4124.
+Static marketing site for Heartwood Earthworx Pty Ltd (ABN 31 667 738 098), a civil earthworks contractor based in Chuwar, Ipswich QLD. Day-to-day work is suburbs within a 30 km radius of Ipswich.
 
 Plain HTML, CSS and a small script. No build step, no server, no secrets. It is meant to be hosted on GitHub Pages, or any other static host, on **heartwoodew.com**.
 
@@ -64,7 +64,7 @@ inclusions/exclusions need confirming before a figure goes on the page.
 The quote form redirects to `thank-you.html` once a real form endpoint
 is set; while the endpoint is a TODO placeholder it opens an email.
 
-The street address and postcode are already in the business schema and on the contact and about pages: 63-69 Gleeson St, New Beith QLD 4124. The suburb, state and ABN are filled in as well.
+The public location is Chuwar, Ipswich QLD. The site does not publish a street address. The suburb, state and ABN are filled in as well.
 
 ## Add job photos
 
