@@ -121,12 +121,13 @@
   function applyEnquiryHash() {
     var select = document.getElementById("enquiry-type");
     if (!select) return;
-    var map = { "#register": "register", "#callback": "callback", "#callup": "callup" };
+    var map = { "#register": "register", "#callback": "callback", "#callup": "callup", "#quote": "quote" };
     var value = map[window.location.hash];
     if (value) select.value = value;
   }
 
   function enquiryLabel(value) {
+    if (value === "quote") return "Quote request";
     if (value === "callback") return "Request a callback";
     if (value === "callup") return "Site call-up";
     return "Register Heartwood as a supplier";
@@ -169,7 +170,8 @@
           "Role: " + (data.get("role") || ""),
           "Phone: " + (data.get("phone") || ""),
           "Email: " + (data.get("email") || ""),
-          "Site or estate: " + (data.get("site") || ""),
+          "Suburb / site: " + (data.get("suburb") || data.get("site") || ""),
+          "Service: " + (data.get("service") || ""),
           "",
           String(data.get("message") || "")
         ];
@@ -190,12 +192,7 @@
         headers: { Accept: "application/json" }
       }).then(function (response) {
         if (!response.ok) throw new Error("Request failed");
-        form.hidden = true;
-        var done = document.getElementById("form-success");
-        if (done) {
-          done.hidden = false;
-          done.focus();
-        }
+        window.location.href = "thank-you.html";
       }).catch(function () {
         say("That didn't send. Email " + (cfg.email || "patrick@heartwoodew.com") + " and it will get through.", "error");
         if (button) button.disabled = false;
