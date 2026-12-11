@@ -55,6 +55,14 @@ Search the project for `TODO_`.
 | Placeholder | File | What to put there |
 | --- | --- | --- |
 | `TODO_FORMSPREE_ID` | `js/config.js` (`formEndpoint`) | Your Formspree form id, or leave it and keep the email fallback |
+| `REPLACE_WITH_GA4_MEASUREMENT_ID` | commented block in every page `<head>` | GA4 measurement ID, then uncomment |
+| `REPLACE_WITH_GOOGLE_ADS_ID` / `REPLACE_WITH_CONVERSION_LABEL` | commented blocks in `<head>` and `thank-you.html` | Google Ads conversion ID/label, then uncomment |
+
+Spoil removal is priced per cubic metre on `spoil-removal.html`, but no
+per-m3 rate is published yet: the rate, GST treatment, minimums and
+inclusions/exclusions need confirming before a figure goes on the page.
+The quote form redirects to `thank-you.html` once a real form endpoint
+is set; while the endpoint is a TODO placeholder it opens an email.
 
 The street address and postcode are already in the business schema and on the contact and about pages: 63-69 Gleeson St, New Beith QLD 4124. The suburb, state and ABN are filled in as well.
 
