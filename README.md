@@ -1,6 +1,6 @@
 # Heartwood Earthworx
 
-Static marketing site for Heartwood Earthworx Pty Ltd (ABN 31 667 738 098), an earthworks and site-services subcontractor based in New Beith, Queensland.
+Static marketing site for Heartwood Earthworx Pty Ltd (ABN 31 667 738 098), a civil earthworks contractor based at 63-69 Gleeson St, New Beith QLD 4124.
 
 Plain HTML, CSS and a small script. No build step, no server, no secrets. It is meant to be hosted on GitHub Pages, or any other static host, on **heartwoodew.com**.
 
@@ -55,12 +55,8 @@ Search the project for `TODO_`.
 | Placeholder | File | What to put there |
 | --- | --- | --- |
 | `TODO_FORMSPREE_ID` | `js/config.js` (`formEndpoint`) | Your Formspree form id, or leave it and keep the email fallback |
-| `TODO_STREET_ADDRESS` | `index.html`, inside the LocalBusiness schema | Street address, or remove the `streetAddress` line if you do not want it public |
-| `TODO_POSTCODE` | `index.html`, same schema block | The postcode for that address |
 
-`TODO_STREET_ADDRESS` and `TODO_POSTCODE` are only in the hidden search-engine data, not on the visible page. Replace them before the site is public so they never show up in a search result.
-
-The suburb (New Beith), state (QLD) and ABN are already filled in. Do not invent a street.
+The street address and postcode are already in the business schema and on the contact and about pages: 63-69 Gleeson St, New Beith QLD 4124. The suburb, state and ABN are filled in as well.
 
 ## Add job photos
 
@@ -170,4 +166,4 @@ Resend keeps sending, and Google keeps receiving, because those paths use MX, SP
 
 ## Fonts
 
-Barlow Condensed (copyright 2017 The Barlow Project Authors) and Source Sans 3 (copyright 2023 Adobe, reserved font name “Source”) are under the SIL Open Font License. The licence texts are `fonts/OFL-barlow.txt` and `fonts/OFL-source-sans-3.txt`.
+Barlow Condensed (copyright 2017 The Barlow Project Authors) and Source Sans 3 (copyright 2023 Adobe, reserved font name “Source”) are under the SIL Open Font License. The license texts are `fonts/OFL-barlow.txt` and `fonts/OFL-source-sans-3.txt`.

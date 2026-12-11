@@ -1,7 +1,7 @@
 /* Heartwood Earthworx — edit this file to change the public phone number,
    the contact email used by the form, and the form endpoint.
    The same phone number is written into the HTML tel links and the
-   LocalBusiness schema in index.html so it still shows with JavaScript off.
+   business schema in index.html so it still shows with JavaScript off.
    Search the project for TODO_ before you point a domain at the site. */
 window.HEARTWOOD_CONFIG = {
   /* Shown on the site. */
