@@ -14,7 +14,7 @@ Each photo is a JPEG and a WebP at the widths in the file name (480, 800, and a 
 | `excavator-stump` | Hero. Excavator pulling a stump. |
 | `excavator-stump-alt` | Same job, a second angle. Recent work. |
 | `excavator-house` | Excavator digging along a house slab. Plant card. |
-| `excavator-wet` | Excavator on a wet house site. About page. |
+| `excavator-wet` | Excavator on a wet site. About page. |
 | `trench` | Service trench. |
 | `rock-breaker` | Excavator with a rock breaker. |
 | `bobcat` | Compact track loader with a 4-in-1 bucket. |
@@ -27,6 +27,6 @@ Each photo is a JPEG and a WebP at the widths in the file name (480, 800, and a 
 | `muddy-access` | Waste in a side access. |
 | `house-grade` | Front of a lot graded. |
 
-Scaffold clean and roof clean have no photo yet. Leave those services as text until there is a real shot. Do not drop in a stock photo.
+Drainage, minor civil works and retaining-wall cuts have no photo yet. Leave those services as text until there is a real shot. Do not drop in a stock photo.
 
 To replace a photo, export a JPEG or WebP at the same file names and widths, with no location data, and keep the `width` and `height` attributes on the `<img>` in step with the real shape.

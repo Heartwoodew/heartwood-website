@@ -129,7 +129,7 @@
   function enquiryLabel(value) {
     if (value === "callback") return "Request a callback";
     if (value === "callup") return "Site call-up";
-    return "Register Heartwood as a trade";
+    return "Register Heartwood as a supplier";
   }
 
   function setupForm() {
